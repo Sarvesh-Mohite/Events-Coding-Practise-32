@@ -43,14 +43,14 @@ The interface is split into two primary sections:
 
 ## Screenshots
 1. Registration Open:
-```
+
 <img width="1920" height="1080" alt="{62FB66C9-22F2-47D0-8E5A-435FF6F9D56B}" src="https://github.com/user-attachments/assets/c5c9d952-78f9-4999-88df-b2a433ab1d48" />
-```
+
 2. Registered:
-```
+
 <img width="1920" height="1080" alt="{DA177708-8EB3-470C-9F8F-C6B5AD8A19EB}" src="https://github.com/user-attachments/assets/a062e7a3-8bc7-468b-97b1-706a5a9b2fbe" />
-```
+
 3. Registration Closed:
-```
+
 <img width="1920" height="1080" alt="{5E4E0F94-ED8D-4F88-9F90-3E7DDE4AF464}" src="https://github.com/user-attachments/assets/0a313f6f-2866-4c9e-97e3-af4ca8481d0a" />
-```
+
